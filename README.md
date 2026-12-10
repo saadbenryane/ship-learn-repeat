@@ -29,4 +29,6 @@ Production notes for each format live in `formats.md`.
 - `README.md`: this overview
 - `outline.md`: the working chapter outline
 - `formats.md`: production notes for the ebook, audiobook and physical editions
+- `outline-layered.md`: the nine-section layered outline for the pilot article
+- `visuals.md`: the visual layer for the pilot article, how each section looks and moves
 - `notes/`: raw notes, stories, examples and research
