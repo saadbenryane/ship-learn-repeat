@@ -14,8 +14,19 @@ Ship Learn Repeat is a method book about building products with AI. It takes the
 4. **Plug-and-Play Tools:** the tools and templates that make each turn of the loop cheap
 5. **Ship Less:** the philosophy of doing fewer things, finishing them, and learning from each one
 
+## Formats
+
+Ship Learn Repeat ships in three formats:
+
+- **Ebook:** PDF, EPUB and MOBI editions
+- **Audiobook:** a narrated edition for the major audio platforms
+- **Physical book:** a print-on-demand paperback edition
+
+Production notes for each format live in `formats.md`.
+
 ## Repository structure
 
 - `README.md`: this overview
 - `outline.md`: the working chapter outline
+- `formats.md`: production notes for the ebook, audiobook and physical editions
 - `notes/`: raw notes, stories, examples and research
