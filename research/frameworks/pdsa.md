@@ -10,7 +10,7 @@ Back to the [research index](../index.md).
 Plan a small change and predict what it will do. Do it, often on a small scale. Study the results against the prediction. Act: adopt, adapt or abandon the change, then run the cycle again.
 
 ## Origin
-Walter Shewhart described a cycle of specification, production and inspection for quality control. W. Edwards Deming adapted it and insisted on the word Study rather than Check, because the point is learning, not inspection.
+Walter Shewhart described a cycle of specification, production and inspection for quality control. W. Edwards Deming adapted it and preferred the word Study to Check, because the point is learning, not inspection. [verify: Deming's wording and Shewhart's dates]
 
 ## Loop shape and cycle length
 Four steps. Cycles can be hours (a clinic testing a new form) or months (a factory process change).

@@ -6,7 +6,7 @@ Each draft is a frozen snapshot. Do not edit old versions. Write a new version i
 |---|---|---|
 | v0 | [v0-pilot.md](v0-pilot.md) | First pilot, about 1,400 words. Archived. Kept for its voice and Saad's support story. |
 | v1 | [v1.md](v1.md) | First full draft on the nine-section outline. Archived. Many items marked [verify] there are now verified in the library. |
-| v2 | v2.md | Current draft, built from the library. Added in the pilot commit. |
+| v2 | [v2.md](v2.md) | **Current draft.** Built from the library, following [../plan.md](../plan.md). |
 
 ## Known differences between snapshots and the library
 
