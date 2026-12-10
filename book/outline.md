@@ -1,10 +1,10 @@
 # Ship Learn Repeat: Outline
 
-Working outline. Each chapter has a placeholder for its core idea, the practice, examples and exercises.
+Working outline for the book. Each chapter has a placeholder for its core idea, the practice, examples and exercises. Research for every chapter comes from [the research library](../research/index.md). The pilot article is planned separately in [pilot/plan.md](../pilot/plan.md).
 
 ## Formats
 
-The same manuscript feeds three editions: ebook, audiobook and physical book. Write each chapter so it reads well on a page and sounds good spoken aloud. See `formats.md`.
+The same manuscript feeds three editions: ebook, audiobook and physical book. Write each chapter so it reads well on a page and sounds good spoken aloud. See [formats.md](formats.md).
 
 ## Introduction
 - Core idea: TBD

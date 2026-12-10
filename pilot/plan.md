@@ -1,6 +1,6 @@
 # Ship Learn Repeat: Layered Outline for the Pilot Article
 
-*Nine sections, each building on the last. Every section is there because of a specific finding or source, not decoration. Visual treatment for each section is in `visuals.md`.*
+*Nine sections, each building on the last. Every section is there because of a specific finding or source, not decoration. Visual treatment for each section is in [visuals.md](visuals.md). This plan is rewritten in the pilot commit, with links into [the research library](../research/index.md).*
 
 **Core claim:** the scientific method works. Ship Learn Repeat is its fast-world form. An AI agent runs the experiments, but a human holds judgment. Without human taste, the loop optimizes for AI-for-AI taste.
 

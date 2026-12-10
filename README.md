@@ -2,33 +2,48 @@
 
 **Ship Less, Learn Faster**
 
-## Premise
+Ship Learn Repeat is a method for building products, and other creative work, with AI. It is the scientific method in its fast-world form: an AI agent runs the experiments, and a human holds the judgment. This repo holds three connected things: a research library, a book plan and a pilot article for saadbenryane.com.
 
-Ship Learn Repeat is a method book about building products with AI. It takes the build, measure, learn loop and applies it to product, design, business and creative work. It is not a memoir. Each chapter gives a repeatable practice: ship the smallest thing that can teach you something, measure what real people do with it, learn what to change, and repeat. AI makes each turn of the loop cheaper and faster, so the skill that matters most is choosing what not to build.
+## How the parts connect
 
-## Table of contents
+```
+research/  ->  the library: every framework, study, critique, culture loop and visual technique, each in one file
+   |
+   +-->  pilot/  ->  the article for saadbenryane.com: plan, visual plan, drafts. Cites research/ by link.
+   |
+   +-->  book/   ->  the book outline and formats. Will cite research/ by link.
+```
 
-1. **The Loop:** ship, measure, learn, repeat, and why speed of learning beats speed of building
-2. **AI-Assisted Ideation:** using AI to generate, test and kill ideas before they cost anything
-3. **From Feedback to Roadmap:** turning signals from users into the next thing to ship
-4. **Plug-and-Play Tools:** the tools and templates that make each turn of the loop cheap
-5. **Ship Less:** the philosophy of doing fewer things, finishing them, and learning from each one
+Rule: every fact lives in exactly one place. A fact about a study or framework lives in its `research/` entry. Plans and drafts link to it instead of restating it. If a draft and a research entry disagree, the research entry wins.
 
-## Formats
+## Where to start
 
-Ship Learn Repeat ships in three formats:
+1. **To see the options:** [research/index.md](research/index.md), the catalog of every entry with category, era and evidence strength.
+2. **To work on the article:** [pilot/plan.md](pilot/plan.md), then the latest draft in [pilot/drafts/](pilot/drafts/README.md).
+3. **To work on the book:** [book/outline.md](book/outline.md) and [book/formats.md](book/formats.md).
 
-- **Ebook:** PDF, EPUB and MOBI editions
-- **Audiobook:** a narrated edition for the major audio platforms
-- **Physical book:** a print-on-demand paperback edition
+## Map
 
-Production notes for each format live in `formats.md`.
+- `README.md`: this map.
+- `research/`
+  - [index.md](research/index.md): the catalog.
+  - [templates.md](research/templates.md): the template every entry follows.
+  - `frameworks/`: one file per learning loop or method.
+  - `evidence/`: one file per study or data source.
+  - `critiques/`: one file per critique or failure mode.
+  - `culture/`: pop culture and creative-practice loops.
+  - `visual-language/`: techniques from educational video channels.
+- `pilot/`
+  - [plan.md](pilot/plan.md): chosen angle and outline, linked to research.
+  - [visuals.md](pilot/visuals.md): visual treatment per section and style guide.
+  - [drafts/](pilot/drafts/README.md): every draft version, with status.
+- `book/`
+  - [outline.md](book/outline.md): working chapter outline.
+  - [formats.md](book/formats.md): ebook, audiobook and physical book production notes.
 
-## Repository structure
+## House rules
 
-- `README.md`: this overview
-- `outline.md`: the working chapter outline
-- `formats.md`: production notes for the ebook, audiobook and physical editions
-- `outline-layered.md`: the nine-section layered outline for the pilot article
-- `visuals.md`: the visual layer for the pilot article, how each section looks and moves
-- `notes/`: raw notes, stories, examples and research
+- Plain English. No em or en dashes.
+- `[verify]` marks any fact not yet checked against a primary or publisher source.
+- `[Saad: ...]` marks anything only Saad can supply. No invented metrics about Saad.
+- Nothing here is published until Saad approves the exact text.

@@ -6,57 +6,15 @@
 
 The pilot article should read like a well-made educational video. It is still a written article, but it is paced like a video. Each section opens on something to look at. The text moves in short beats. Visuals carry the argument, not just decorate it. Saad appears on camera at the turns, because this is his voice and his name on the site. The goal is educational and beautiful, in Saad's own plain style. No hype, no stock-photo filler.
 
-This file maps the nine-section layered outline in `outline-layered.md` to a visual treatment. It does not change `article-pilot.md`.
+This file maps the sections of the pilot outline in [plan.md](plan.md) to a visual treatment. It applies to the current draft listed in [drafts/](drafts/README.md).
 
 ## Techniques we borrow
 
-### K Creative: not confirmed
-
-We could not confidently identify the channel. A search for "K Creative" turned up these:
-- [@kcreative001](https://www.optell.com/en/youtube-kol/k%20creative-v2_a38e234b48838c0b0f91b426/), a Myanmar channel with editing and logo design tutorials.
-- A second channel, K Creative 2.0 (@kcreative02), on logo design and video editing.
-- A Myanmar film marketing agency also called K Creative.
-- A commenter named "K Creative Talent" who mixes AI and real footage.
-
-None of these clearly matches "an Asian educational channel about After Effects and Higgsfield that makes very polished videos". Nothing here is taken from K Creative until Saad confirms the exact channel link. When he does, add its techniques in this spot.
-
-### Kurzgesagt: In a Nutshell
-
-Sources: [About our YouTube channel](https://kurzgesagt.org/what-we-do?visit=videos) and [How to Make a Kurzgesagt Video in 1200 Hours](https://www.youtube.com/watch?v=uFk0mgljtns). Both are from Kurzgesagt.
-
-- **Script first.** They call the script the backbone and the bottleneck. A script goes through about a dozen drafts, and experts fact-check it. Each video ships with a source sheet.
-- **Visual metaphors are planned in sketches.** Before any illustration, they decide the metaphors, the transitions between ideas and which scenes need the most attention.
-- **Words matched to images.** They try to find "the right images to the words in the script", so the image does the explaining.
-- **Restrained, consistent style.** Flat vector illustration, built in Illustrator and animated in After Effects.
-- **Regular review rounds.** Every few days the team reviews and tweaks the work. It is their own build, measure, learn loop.
-
-What we take: a planned visual metaphor for the hard ideas, a consistent illustration style, and a source sheet for every claim.
-
-### Johnny Harris
-
-Source: [The Rise of Johnny Harris, Explained (Interview)](https://www.youtube.com/watch?v=Fa1_VWuIElE), Johnny Harris in his own words.
-
-- **Two-column script.** The left column is the words. The right column is the visual for each sentence. Sentences stay short, and he will not say something unless a visual can "dance with" it.
-- **A visual that shows the tension.** He looks for an image that tells anyone, at a glance, that "something's up".
-- **Art direction for each piece.** Every video gets its own direction: how archive material is treated, what the maps look like, the typography, and the on-camera set.
-- **On camera plus visual anchors.** He talks to camera, then guides the viewer through a visual anchor with his voice.
-
-Third-party breakdowns of the style describe maps that move, paper and grain texture, documents with one line highlighted, and one accent color. See [How to Edit Like Johnny Harris](https://makemoonshot.co/blog/johnny-harris-style-editing), which is not endorsed by Harris. Treat these as other people's analysis, not his own statements.
-
-What we take: the two-column discipline (every paragraph has a visual), evidence shown on screen with one line highlighted, and a single accent color.
-
-### Ali Abdaal
-
-Source: [The Ultimate Guide to YouTube](https://aliabdaal.com/youtube/the-ultimate-guide-to-youtube/), from Ali Abdaal's own site.
-
-- **Hook in the first 10 to 30 seconds.** He suggests spending 10 to 20 minutes on the first 10 seconds alone.
-- **Three-part edit.**
-  - A tight A-cut of him talking, with pauses removed.
-  - Then B-roll: second-camera clips, titles, lower thirds, images, screen recordings and handwritten animations.
-  - Then polish: music, sound effects and color grade.
-- **Section titles and lower thirds** make the video easier to follow and carry branding.
-
-What we take: the hook discipline for the article's first screen, a talking-head personal presence, and screen recordings as proof for Saad's own examples.
+The channel research lives in [research/visual-language/](../research/index.md#visual-language-4). In short, from each channel:
+- **[Kurzgesagt](../research/visual-language/kurzgesagt.md):** planned visual metaphors, one consistent illustration style, a source sheet for every claim.
+- **[Johnny Harris](../research/visual-language/johnny-harris.md):** the two-column script, so every paragraph has a visual partner. Evidence shown on screen. One accent color.
+- **[Ali Abdaal](../research/visual-language/ali-abdaal.md):** a hook in the first screen, his own on-camera presence, screen recordings as proof.
+- **[K Creative](../research/visual-language/k-creative.md):** not confirmed yet, so nothing is borrowed.
 
 ## Section map
 
